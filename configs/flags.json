@@ -1,0 +1,22 @@
+{
+  "seed": "switchboard-seed",
+  "flags": {
+    "newEditorUI": {
+      "key": "newEditorUI",
+      "default": false,
+      "requiresSegments": ["beta_testers"],
+      "rollout": 20
+    }
+  },
+  "experiments": {
+    "abTest2025": {
+      "key": "abTest2025",
+      "seed": "ab-seed",
+      "variants": [
+        { "name": "control", "weight": 50 },
+        { "name": "treatment", "weight": 50 }
+      ]
+    }
+  }
+}
+

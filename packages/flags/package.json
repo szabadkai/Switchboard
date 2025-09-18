@@ -1,0 +1,18 @@
+{
+  "name": "@switchboard/flags",
+  "version": "0.1.0",
+  "private": false,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --version && echo 'Tests run via workspace; add jest if needed'"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+

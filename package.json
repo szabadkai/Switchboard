@@ -1,0 +1,33 @@
+{
+    "name": "switchboard",
+    "private": true,
+    "version": "0.1.0",
+    "packageManager": "pnpm@9.12.1",
+    "scripts": {
+        "build": "pnpm -r -F '@switchboard/*' run build",
+        "test": "jest --passWithNoTests",
+        "build:examples": "pnpm -F examples run build",
+        "dev:api": "pnpm -F @switchboard/mock-api run start",
+        "dev:example": "pnpm -F examples run start",
+        "lint": "eslint . --ext .ts,.js,.cjs",
+        "format": "prettier --write .",
+        "validate:config": "node scripts/validate-config.cjs"
+    },
+    "engines": {
+        "node": ">=18"
+    },
+    "devDependencies": {
+        "@types/jest": "^29.5.12",
+        "@typescript-eslint/eslint-plugin": "^7.15.0",
+        "@typescript-eslint/parser": "^7.15.0",
+        "ajv": "^8.17.1",
+        "ajv-formats": "^3.0.1",
+        "eslint": "^8.57.0",
+        "eslint-config-prettier": "^9.1.0",
+        "eslint-plugin-import": "^2.29.1",
+        "jest": "^29.7.0",
+        "prettier": "^3.3.3",
+        "ts-jest": "^29.2.5",
+        "typescript": "^5.5.4"
+    }
+}
